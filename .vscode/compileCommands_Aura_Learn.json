@@ -1,0 +1,1146 @@
+[
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\AuraLogChannels.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\AuraLogChannels.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Aura_Learn.Build.cs",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Aura_Learn.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Aura_Learn.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AI\\AuraAIController.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AI\\BTService_FindNearestPlayer.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AI\\BTTask_Attack.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Abilities\\ArcaneShards.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Abilities\\AuraBeamSpell.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Abilities\\AuraDamageGameplayAbility.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Abilities\\AuraFireBlast.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Abilities\\AuraFireBolt.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Abilities\\AuraMeleeAttack.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Abilities\\AuraPassiveAbility.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Abilities\\AuraProjectileSpell.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Abilities\\AuraSummonAbility.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Abilities\\Electrocute.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\AbilityTasks\\TargetDataUnderMouse.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\AsyncTasks\\WaitCooldownChange.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\AuraAbilitySystemBPLibary.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\AuraAbilitySystemComponent.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\AuraAttributeSet.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\AuraGameplayAbility.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Data\\AbilitieDescriptions.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Data\\AbilityInfo.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Data\\AttributeInfo.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Data\\CharacterClassInfo.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Data\\LevelUpInfo.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Data\\LootTiers.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Debuff\\DebuffNiagaraComponent.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\ExecCalc\\ExecCalc_Damage.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\ModMagCalc\\MMC_MaxHealth.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\ModMagCalc\\MMC_MaxMana.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AbilitySystem\\Passive\\PassiveNiagaraComponent.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Actor\\AuraEffectActor.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Actor\\AuraEnemySpawnPoint.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Actor\\AuraEnemySpawnVolume.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Actor\\AuraFireBall.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Actor\\AuraProjectile.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Actor\\CheckPoint.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Actor\\MagicCircle.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Actor\\MapEntrance.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Actor\\PointCollection.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AuraAbilitySystemGlobals.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AuraAbilityTypes.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AuraAssetManager.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\AuraGameplayTags.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Character\\AuraCharacter.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Character\\AuraCharacterBase.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Character\\AuraEnemy.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Game\\AuraGameInstance.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Game\\AuraGameModeBase.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Game\\LoadScreenSaveGame.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Input\\AuraInputComponent.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Input\\AuraInputConfig.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Interaction\\CombatInterface.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Interaction\\EnemyInterface.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Interaction\\HighlightInterface.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Interaction\\PlayerInterface.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Interaction\\SaveInterface.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Player\\AuraPlayerController.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\Player\\AuraPlayerState.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\UI\\HUD\\AuraHUD.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\UI\\HUD\\LoadScreenHUD.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\UI\\ViewMode\\MVVM_LoadScreen.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\UI\\ViewMode\\MVVM_LoadSlot.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\UI\\WidgetController\\AttributeMenuWgtController.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\UI\\WidgetController\\AuraWidgetController.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\UI\\WidgetController\\OverlayWidgetController.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\UI\\WidgetController\\SpellMenuWgtController.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\UI\\Widget\\AuraUserWidget.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\UI\\Widget\\DamageTextComponent.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Private\\UI\\Widget\\LoadScreenWgt.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AI\\AuraAIController.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AI\\BTService_FindNearestPlayer.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AI\\BTTask_Attack.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Abilities\\ArcaneShards.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Abilities\\AuraBeamSpell.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Abilities\\AuraDamageGameplayAbility.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Abilities\\AuraFireBlast.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Abilities\\AuraFireBolt.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Abilities\\AuraMeleeAttack.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Abilities\\AuraPassiveAbility.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Abilities\\AuraProjectileSpell.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Abilities\\AuraSummonAbility.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Abilities\\Electrocute.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\AbilityTasks\\TargetDataUnderMouse.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\AsyncTasks\\WaitCooldownChange.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\AuraAbilitySystemBPLibary.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\AuraAbilitySystemComponent.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\AuraAttributeSet.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\AuraGameplayAbility.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Data\\AbilitieDescriptions.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Data\\AbilityInfo.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Data\\AttributeInfo.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Data\\CharacterClassInfo.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Data\\LevelUpInfo.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Data\\LootTiers.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Debuff\\DebuffNiagaraComponent.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\ExecCalc\\ExecCalc_Damage.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\ModMagCalc\\MMC_MaxHealth.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\ModMagCalc\\MMC_MaxMana.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AbilitySystem\\Passive\\PassiveNiagaraComponent.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Actor\\AuraEffectActor.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Actor\\AuraEnemySpawnPoint.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Actor\\AuraEnemySpawnVolume.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Actor\\AuraFireBall.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Actor\\AuraProjectile.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Actor\\CheckPoint.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Actor\\MagicCircle.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Actor\\MapEntrance.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Actor\\PointCollection.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AuraAbilitySystemGlobals.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AuraAbilityTypes.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AuraAssetManager.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\AuraGameplayTags.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Character\\AuraCharacter.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Character\\AuraCharacterBase.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Character\\AuraEnemy.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Game\\AuraGameInstance.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Game\\AuraGameModeBase.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Game\\LoadScreenSaveGame.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Input\\AuraInputComponent.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Input\\AuraInputConfig.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Interaction\\CombatInterface.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Interaction\\EnemyInterface.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Interaction\\HighlightInterface.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Interaction\\PlayerInterface.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Interaction\\SaveInterface.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Player\\AuraPlayerController.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\Player\\AuraPlayerState.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\UI\\HUD\\AuraHUD.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\UI\\HUD\\LoadScreenHUD.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\UI\\ViewMode\\MVVM_LoadScreen.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\UI\\ViewMode\\MVVM_LoadSlot.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\UI\\WidgetController\\AttributeMenuWgtController.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\UI\\WidgetController\\AuraWidgetController.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\UI\\WidgetController\\OverlayWidgetController.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\UI\\WidgetController\\SpellMenuWgtController.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\UI\\Widget\\AuraUserWidget.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\UI\\Widget\\DamageTextComponent.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "D:\\UE5\\GASAura-master\\Source\\Aura_Learn\\Public\\UI\\Widget\\LoadScreenWgt.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\UE5\\GASAura-master\\.vscode\\compileCommands_Aura_Learn\\Aura_Learn.1.rsp"
+		],
+		"directory": "D:\\UE5\\UE_5.6\\Engine\\Source"
+	}
+]
