@@ -1,12 +1,12 @@
-# Aura Learn
+# Aura
 
 Technical Unreal Engine action RPG demo focused on building a scalable GAS-driven combat framework in C++.
 
 ## Overview
 
-`Aura Learn` is a top-down fantasy action RPG demo built as a gameplay systems project rather than a content-heavy game sample. The main goal is to show how a modern Unreal Engine combat character can be assembled around the Gameplay Ability System, with clean separation between abilities, attributes, input, AI, UI, and persistence.
+`Aura` is a top-down fantasy action RPG demo built as a gameplay systems project rather than a content-heavy game sample. The main goal is to show how a modern Unreal Engine combat character can be assembled around the Gameplay Ability System, with clean separation between abilities, attributes, input, AI, UI, and persistence.
 
-At a high level, this demo lets the player control a hero character in a Diablo-like combat loop: move through the world, target enemies, cast different types of abilities, apply damage and debuffs, gain experience, level up, unlock or upgrade skills, and preserve progression through a save/load flow. Enemies are driven by AI behaviors and participate in the same combat pipeline, so the project works as a compact end-to-end RPG framework instead of a single isolated mechanic.
+This demo lets the player control a hero character in a combat loop: move through the world, target enemies, cast different types of abilities, apply damage and debuffs, gain experience, level up, unlock or upgrade skills, and preserve progression through a save/load flow. Enemies are driven by AI behaviors and participate in the same combat pipeline, so the project works as a compact end-to-end RPG framework instead of a single isolated mechanic.
 
 The codebase is especially useful for studying how GAS can serve as the backbone of an ARPG:
 
