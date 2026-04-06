@@ -8,6 +8,9 @@ Technical Unreal Engine action RPG demo focused on building a scalable GAS-drive
 
 This demo lets the player control a hero character in a combat loop: move through the world, target enemies, cast different types of abilities, apply damage and debuffs, gain experience, level up, unlock or upgrade skills, and preserve progression through a save/load flow. Enemies are driven by AI behaviors and participate in the same combat pipeline, so the project works as a compact end-to-end RPG framework instead of a single isolated mechanic.
 
+<img width="2441" height="1088" alt="ad16f5f5-f1bc-4e35-bd59-5c17701660a7" src="https://github.com/user-attachments/assets/facb8a5f-f75a-4b38-9b15-26569bd6628b" />
+
+
 The codebase is especially useful for studying how GAS can serve as the backbone of an ARPG:
 
 - player and enemy combat both flow through a shared ability/attribute model
